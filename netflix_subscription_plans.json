@@ -1,0 +1,26 @@
+[
+    {
+        "plan_id": 1,
+        "plan_name": "Basic",
+        "price": 499,
+        "currency": "INR",
+        "video_quality": "SD",
+        "max_devices": 1
+    },
+    {
+        "plan_id": 2,
+        "plan_name": "Standard",
+        "price": 649,
+        "currency": "INR",
+        "video_quality": "HD",
+        "max_devices": 2
+    },
+    {
+        "plan_id": 3,
+        "plan_name": "Premium",
+        "price": 799,
+        "currency": "INR",
+        "video_quality": "4K",
+        "max_devices": 4
+    }
+]

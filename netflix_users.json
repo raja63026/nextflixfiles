@@ -1,0 +1,18 @@
+[
+    {
+        "user_id": 101,
+        "name": "Rajendra Y",
+        "email": "rajendra@gmail.com",
+        "country": "India",
+        "subscription_plan": "Premium",
+        "signup_date": "2024-01-15"
+    },
+    {
+        "user_id": 102,
+        "name": "Anita Sharma",
+        "email": "anita@gmail.com",
+        "country": "USA",
+        "subscription_plan": "Standard",
+        "signup_date": "2023-11-20"
+    }
+]

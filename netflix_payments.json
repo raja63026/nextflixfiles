@@ -1,0 +1,18 @@
+[
+    {
+        "payment_id": 401,
+        "user_id": 101,
+        "amount": 799,
+        "currency": "INR",
+        "payment_date": "2025-02-01",
+        "payment_status": "Success"
+    },
+    {
+        "payment_id": 402,
+        "user_id": 102,
+        "amount": 15.99,
+        "currency": "USD",
+        "payment_date": "2025-02-02",
+        "payment_status": "Success"
+    }
+]

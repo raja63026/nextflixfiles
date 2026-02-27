@@ -1,0 +1,16 @@
+[
+    {
+        "watch_id": 301,
+        "user_id": 101,
+        "movie_id": 201,
+        "watch_date": "2025-02-01",
+        "watch_duration_minutes": 115
+    },
+    {
+        "watch_id": 302,
+        "user_id": 102,
+        "movie_id": 202,
+        "watch_date": "2025-02-03",
+        "watch_duration_minutes": 130
+    }
+]
